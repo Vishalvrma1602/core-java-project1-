@@ -1,0 +1,18 @@
+//package MyCode;
+//import java.util.*;
+//
+//public class squarePatt {
+//	public static void main(String[] args) {
+//		try(Scanner sc = new Scanner(System.in)){
+//			System.out.print("enter a number how big square you want: ");
+//			int n = sc.nextInt();
+//			
+//			for(int i = 1; i <= n; i++) {
+//				for(int j = 1; j<= n; j++) {
+//					System.out.print("* ");
+//				}
+//			System.out.println();
+//			}
+//		}
+//	}
+//}
